@@ -1,6 +1,4 @@
-Here's a full **ready-to-clone GitHub folder structure** for your Superstore Retail BI portfolio, including starter content. You can download, add your dataset and screenshots, and it's interview-ready.
 
----
 
 # 📂 retail-sales-bi-portfolio
 
@@ -91,7 +89,5 @@ This project analyzes retail sales data from a Superstore dataset to provide act
 
 ---
 
-I can also **populate the notebooks with starter code for EDA, segmentation, profitability, and PySpark analysis**, so you can just clone and run everything immediately.  
 
-Do you want me to generate all **four notebooks with full starter code** next?
 
